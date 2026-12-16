@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1944,7 +1944,7 @@
           "ru": "Дорогие гости,"
         },
         "description": {
-          "tr": "İçerik ve fiyatlar kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content and prices are fictional; images are representative.",
           "ar": "المحتوى والأسعار افتراضية، والصور تمثيلية.",
           "de": "Inhalte und Preise sind fiktiv; die Bilder sind symbolisch.",
@@ -2102,7 +2102,7 @@
           "ru": "Отзывы из трёх филиалов, ответы от кухни"
         },
         "metin": {
-          "tr": "Her yoruma şube müdürü yanıt verir. Kurgusal demo yorumlardır.",
+          "tr": "Her yoruma şube müdürü yanıt verir..",
           "en": "The branch manager replies to every review. These are fictional demo reviews.",
           "ar": "يردّ مدير الفرع على كل تقييم. هذه تقييمات تجريبية افتراضية.",
           "de": "Auf jede Bewertung antwortet der Filialleiter. Fiktive Demo-Bewertungen.",
@@ -2150,7 +2150,7 @@
           "ru": "Отзывы из трёх филиалов, ответы от кухни"
         },
         "description": {
-          "tr": "İçerik ve fiyatlar kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content and prices are fictional; images are representative.",
           "ar": "المحتوى والأسعار افتراضية، والصور تمثيلية.",
           "de": "Inhalte und Preise sind fiktiv; die Bilder sind symbolisch.",
@@ -2386,7 +2386,7 @@
           "ru": "Три двери, одна кастрюля: наш ближайший ресторан"
         },
         "metin": {
-          "tr": "Heykel’de çarşı öğlesi, Nilüfer’de kampüs akşamı, Mudanya’da iskele sofrası. Sekmeden şubeyi seçin, yol tarifini açın; telefon ve WhatsApp üç şubede ortaktır. İçerik ve fiyatlar kurgusaldır; görseller temsilîdir.",
+          "tr": "Heykel’de çarşı öğlesi, Nilüfer’de kampüs akşamı, Mudanya’da iskele sofrası. Sekmeden şubeyi seçin, yol tarifini açın; telefon ve WhatsApp üç şubede ortaktır.",
           "en": "A market lunch in Heykel, a campus dinner in Nilufer, a pier-side table in Mudanya. Pick a branch from the tabs and open the directions; phone and WhatsApp are shared by all three. Content and prices are fictional; images are representative.",
           "ar": "غداء السوق في هيكل، وعشاء الحرم الجامعي في نيلوفر، ومائدة الرصيف في مودانيا. اختر الفرع من الألسنة وافتح الاتجاهات؛ الهاتف وواتساب مشتركان بين الفروع الثلاثة. المحتوى والأسعار افتراضية، والصور تمثيلية.",
           "de": "Mittagsbasar am Heykel, Campus-Abend in Nilüfer, Tisch am Anleger in Mudanya. Wählen Sie die Filiale im Tab und öffnen Sie die Wegbeschreibung; Telefon und WhatsApp gelten für alle drei Filialen gemeinsam. Inhalte und Preise sind fiktiv; die Bilder sind symbolisch.",
@@ -2456,7 +2456,7 @@
           "ru": "Три двери, одна кастрюля: наш ближайший ресторан"
         },
         "description": {
-          "tr": "İçerik ve fiyatlar kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content and prices are fictional; images are representative.",
           "ar": "المحتوى والأسعار افتراضية، والصور تمثيلية.",
           "de": "Inhalte und Preise sind fiktiv; die Bilder sind symbolisch.",
@@ -2470,7 +2470,7 @@
           "ru": "Üç Kapı Lokantası"
         },
         "panelText": {
-          "tr": "İçerik ve fiyatlar kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content and prices are fictional; images are representative.",
           "ar": "المحتوى والأسعار افتراضية، والصور تمثيلية.",
           "de": "Inhalte und Preise sind fiktiv; die Bilder sind symbolisch.",
@@ -2686,7 +2686,7 @@
           "ru": "Что и когда кладут в кастрюлю?"
         },
         "metin": {
-          "tr": "Sebzeyi ve balığı mevsiminde, sabah pazarından alırız. Bir aya dokunun, o ay tahtaya düşebilecekleri görün; koyu bant en lezzetli aylardır. İçerik ve fiyatlar kurgusaldır; görseller temsilîdir.",
+          "tr": "Sebzeyi ve balığı mevsiminde, sabah pazarından alırız. Bir aya dokunun, o ay tahtaya düşebilecekleri görün; koyu bant en lezzetli aylardır.",
           "en": "We buy vegetables and fish in season, from the morning market. Tap a month to see what may reach the board then; the dark band marks the tastiest months. Content and prices are fictional; images are representative.",
           "ar": "نشتري الخضار والسمك في موسمها من سوق الصباح. اضغط على شهر لترى ما قد يظهر على اللوح فيه؛ والشريط الداكن يدلّ على أطيب الأشهر. المحتوى والأسعار افتراضية، والصور تمثيلية.",
           "de": "Gemüse und Fisch kaufen wir in der Saison, morgens auf dem Markt. Tippen Sie auf einen Monat, um zu sehen, was in dem Monat auf die Tafel kommen kann; das dunkle Band zeigt die köstlichsten Monate. Inhalt und Preise sind fiktiv; die Bilder sind symbolisch.",
@@ -2765,7 +2765,7 @@
           "ru": "Что и когда кладут в кастрюлю?"
         },
         "description": {
-          "tr": "İçerik ve fiyatlar kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content and prices are fictional; images are representative.",
           "ar": "المحتوى والأسعار افتراضية، والصور تمثيلية.",
           "de": "Inhalte und Preise sind fiktiv; die Bilder sind symbolisch.",
@@ -2934,7 +2934,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Bursa’da üç şubeli ev yemeği lokantası: Heykel, Nilüfer ve Mudanya iskele. İçerik ve fiyatlar kurgusaldır; görseller temsilîdir.",
+          "tr": "Bursa’da üç şubeli ev yemeği lokantası: Heykel, Nilüfer ve Mudanya iskele.",
           "en": "A home-cooking restaurant with three branches in Bursa: Heykel, Nilufer and Mudanya pier. Content and prices are fictional; images are representative.",
           "ar": "مطعم أكل منزلي له ثلاثة فروع في بورصة: هيكل ونيلوفر ورصيف مودانيا. المحتوى والأسعار افتراضية، والصور تمثيلية.",
           "de": "Restaurant mit Hausmannskost, drei Filialen in Bursa: Heykel, Nilüfer und Mudanya-Pier. Inhalte und Preise sind fiktiv; Bilder sind repräsentativ.",
@@ -3033,7 +3033,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3188,7 +3188,7 @@
           "ru": "Что сегодня в кастрюле?"
         },
         "metin": {
-          "tr": "Tahta her sabah 10:30’da üç şubede aynı yazılır; biten yemek silinir. İçerik ve fiyatlar kurgusaldır; görseller temsilîdir.",
+          "tr": "Tahta her sabah 10:30’da üç şubede aynı yazılır; biten yemek silinir.",
           "en": "The board is written the same at all three branches every morning at 10:30; finished dishes are wiped off. Content and prices are fictional; images are representative.",
           "ar": "يُكتب اللوح بالطريقة نفسها في الفروع الثلاثة كل صباح الساعة 10:30، ويُمسح الطبق الذي ينفد. المحتوى والأسعار افتراضية، والصور تمثيلية.",
           "de": "Die Tafel wird jeden Morgen um 10:30 Uhr in den drei Filialen gleich beschrieben; was aus ist, wird gelöscht. Inhalte und Preise sind fiktiv; die Bilder sind symbolisch.",
