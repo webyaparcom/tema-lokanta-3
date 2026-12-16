@@ -1,7 +1,7 @@
 {
   "name": "Üç Kapı Lokantası",
   "short_name": "Üç Kapı Loka",
-  "description": "Üç Kapı Lokantası: Bursa’da üç şubeli ev yemeği lokantası; şube adresleri, günün kara tahtası, mevsim takvimi ve örnek fiyatlar. Demo site; içerik kurgusaldır.",
+  "description": "Üç Kapı Lokantası: Bursa’da üç şubeli ev yemeği lokantası; şube adresleri, günün kara tahtası, mevsim takvimi ve örnek fiyatlar.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
